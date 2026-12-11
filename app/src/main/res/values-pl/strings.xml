@@ -1035,7 +1035,7 @@
     <string name="tomorrow">Jutro</string>
     <string name="onboarding_welcome_to">Witaj w</string>
     <string name="onboarding_tagline">Ekran główny, który dostosujesz bez ograniczeń</string>
-    <string name="onboarding_design_home">Zaprojektuj mój ekran główny</string>
+    <string name="onboarding_design_home">Zaprojektuj swój ekran główny</string>
     <string name="onboarding_import_lead">Przechodzisz z innego launchera?</string>
     <string name="onboarding_import_action"><u>Zaimportuj swoje ustawienia</u></string>
     <string name="onboarding_privacy_line">Supernova nie zbiera danych. Nic nie opuszcza Twojego telefonu.</string>
